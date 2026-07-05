@@ -1,0 +1,212 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+
+body{
+
+    background-image:url("https://i.pinimg.com/736x/1b/89/51/1b8951f7624d1009de7580320cf8a7c6.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+/* GLASS CARD */
+
+.container{
+
+    width:430px;
+
+    padding:35px;
+
+    background:rgb(221, 217, 217);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(243, 243, 243, 0.3);
+
+    border-radius:20px;
+
+    box-shadow:0 8px 30px rgba(240, 239, 239, 0.5);
+
+    text-align:center;
+
+}
+
+/* TITLE */
+
+.container h1{
+
+    color:rgb(5, 0, 0);
+
+    margin-bottom:25px;
+
+    font-size:34px;
+
+    letter-spacing:1px;
+
+}
+
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:rgba(255,255,255,.9);
+
+    color:#111;
+
+    font-size:16px;
+
+    outline:none;
+
+    margin-bottom:18px;
+
+}
+
+input::placeholder{
+
+    color:#020000;
+
+}
+
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#E50914;
+
+    color:rgb(0, 0, 0);
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#ff2d3d;
+
+    transform:scale(1.03);
+
+}
+
+
+
+#movie-info{
+
+    margin-top:25px;
+
+    color:rgb(0, 0, 0);
+
+}
+
+
+
+#movie-info img{
+
+    width:220px;
+
+    border-radius:12px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.6);
+
+    margin-bottom:20px;
+
+}
+
+
+
+#movie-info h2{
+
+    color:#000000;
+
+    margin-bottom:10px;
+
+    font-size:28px;
+
+}
+
+/* DETAILS */
+
+#movie-info p{
+
+    margin:8px 0;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+}
+
+/* LABELS */
+
+#movie-info strong{
+
+    color:#000000;
+
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.container{
+
+width:95%;
+
+padding:25px;
+
+}
+
+.container h1{
+
+font-size:28px;
+
+}
+
+#movie-info img{
+
+width:180px;
+
+}
+
+}
